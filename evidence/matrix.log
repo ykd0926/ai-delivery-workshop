@@ -1,0 +1,7 @@
+runs/matrix-2qry6qjd/cases.csv
+implementation    ok  error  wrong
+original          63     16      0
+input_guard       64     15      0
+board_head        57      0     22
+next_task         79      0      0
+MATRIX OK

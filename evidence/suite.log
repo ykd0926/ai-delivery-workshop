@@ -1,0 +1,52 @@
+test_all_archived (test_contract.Rules.test_all_archived) ... ok
+test_archive (test_contract.Rules.test_archive) ... ok
+test_empty (test_contract.Rules.test_empty) ... ok
+test_oldest (test_contract.Rules.test_oldest) ... ok
+test_priority (test_contract.Rules.test_priority) ... ok
+test_archive_all_leaves_history_and_dispatch_is_a_no_op (test_desk.DeskTests.test_archive_all_leaves_history_and_dispatch_is_a_no_op) ... ok
+test_archive_targets_one_active_task_only (test_desk.DeskTests.test_archive_targets_one_active_task_only) ... ok
+test_caller_cannot_edit_the_queue_by_changing_a_snapshot (test_desk.DeskTests.test_caller_cannot_edit_the_queue_by_changing_a_snapshot) ... ok
+test_clear_drops_history_and_seed_restores_sample_without_rewinding (test_desk.DeskTests.test_clear_drops_history_and_seed_restores_sample_without_rewinding) ... ok
+test_dispatch_moves_earliest_not_top_to_archive (test_desk.DeskTests.test_dispatch_moves_earliest_not_top_to_archive) ... ok
+test_invalid_add_cannot_change_rows_or_revision (test_desk.DeskTests.test_invalid_add_cannot_change_rows_or_revision) ... ok
+test_reject_bad_envelopes_without_consuming_revision (test_desk.DeskTests.test_reject_bad_envelopes_without_consuming_revision) ... ok
+test_same_minute_keeps_insertion_order_even_if_priority_and_id_disagree (test_desk.DeskTests.test_same_minute_keeps_insertion_order_even_if_priority_and_id_disagree) ... ok
+test_add_and_dispatch_round_trip (test_http.HTTPTests.test_add_and_dispatch_round_trip) ... 127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+ok
+test_foreign_origin_and_unexpected_host_are_rejected (test_http.HTTPTests.test_foreign_origin_and_unexpected_host_are_rejected) ... 127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 403 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 403 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 403 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 403 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+ok
+test_front_page_and_state (test_http.HTTPTests.test_front_page_and_state) ... 127.0.0.1 - - [25/Dec/2026 14:24:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /desk.py HTTP/1.1" 404 -
+ok
+test_malformed_or_invalid_requests_leave_state_alone (test_http.HTTPTests.test_malformed_or_invalid_requests_leave_state_alone) ... 127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 415 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 413 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 400 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 400 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 400 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+ok
+test_stale_second_client_cannot_dispatch_twice (test_http.HTTPTests.test_stale_second_client_cannot_dispatch_twice) ... 127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "POST /api/action HTTP/1.1" 409 -
+127.0.0.1 - - [25/Dec/2026 14:24:51] "GET /api/state HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.261s
+
+OK

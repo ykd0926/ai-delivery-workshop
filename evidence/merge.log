@@ -1,0 +1,25 @@
+cd runs/merge-mczfuyy0/repo
+Python 3.11.9 / git version 2.53.0.windows.1
+BASE e97817b5f5f1f9b672ea7c56005f3309c8eb1000
+  oldest expected=T01 actual=T01 PASS
+  test_exit=0
+A ec08776ed028269a94c9ca04ca8a0dbcec9955ab
+  oldest expected=T01 actual=T01 PASS
+  priority expected=T02 actual=T02 PASS
+  test_exit=0
+B 4065545755c287d9ef08175ca6ea05c73c42b1ef
+  oldest expected=T01 actual=T01 PASS
+  archive expected=T01 actual=T01 PASS
+  test_exit=0
+git_merge_exit=0
+MERGED f4ffefccdf4553fd5b79fe872dba826bc7946ff0
+  oldest expected=T01 actual=T02 FAIL
+  priority expected=T02 actual=T02 PASS
+  archive expected=T01 actual=T01 PASS
+  test_exit=1
+FIXED 06fce23eee43da94bdf910de734f57fb6c6c9440
+  oldest expected=T01 actual=T01 PASS
+  priority expected=T02 actual=T02 PASS
+  archive expected=T01 actual=T01 PASS
+  test_exit=0
+REPLAY OK

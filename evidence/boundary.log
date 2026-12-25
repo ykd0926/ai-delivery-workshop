@@ -1,0 +1,5 @@
+runs\boundary-wt4mfpal
+01-original   passed=3/3   errors=0   exit=0   expected=True
+02-boundaries   passed=3/5   errors=2   exit=1   expected=True
+03-fixed   passed=5/5   errors=0   exit=0   expected=True
+REPLAY OK

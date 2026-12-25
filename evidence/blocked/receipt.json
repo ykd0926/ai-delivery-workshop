@@ -1,0 +1,14 @@
+{
+  "expected": "3c88328883ceb23bdf13fb145b1f644b46a41308",
+  "actual": "b496b8d8a731293ebfe8449c09ac0e98872491fa",
+  "checks": 0,
+  "status": "BLOCKED",
+  "exit": 2,
+  "when": "2026-12-25T06:24:53.907035+00:00",
+  "python": "3.11.9",
+  "system": "Windows",
+  "stages": [],
+  "scope": "local teaching snapshot",
+  "git": "git version 2.53.0.windows.1",
+  "reason": "待验与实测提交不一致，未执行用例"
+}

@@ -1,0 +1,43 @@
+name: Verify workshop
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  workshop:
+    name: ${{ matrix.os }} · Python 3.11
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.11"
+      - name: Check environment
+        run: |
+          python --version
+          git --version
+      - name: Run all five workshop checks
+        run: python -X utf8 verify.py
+      - name: Show each stage and handoff receipts
+        if: always()
+        shell: python
+        run: |
+          from pathlib import Path
+          for log in sorted(Path("runs").glob("all-*/*.log")):
+              print(log.name)
+              print(log.read_text(encoding="utf-8"))

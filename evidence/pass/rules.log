@@ -1,0 +1,10 @@
+test_all_archived (test_contract.Rules.test_all_archived) ... ok
+test_archive (test_contract.Rules.test_archive) ... ok
+test_empty (test_contract.Rules.test_empty) ... ok
+test_oldest (test_contract.Rules.test_oldest) ... ok
+test_priority (test_contract.Rules.test_priority) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

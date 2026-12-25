@@ -1,0 +1,80 @@
+﻿case,input,expected,original,original_verdict,input_guard,input_guard_verdict,board_head,board_head_verdict,next_task,next_task_verdict
+1,[],None,ValueError,error,None,ok,None,ok,None,ok
+2,T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+3,T00 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+4,T01 open,T01,T01,ok,T01,ok,T01,ok,T01,ok
+5,T01 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+6,T02 open,T02,T02,ok,T02,ok,T02,ok,T02,ok
+7,T02 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+8,T00 open / T01 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+9,T00 open / T01 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+10,T00 archived / T01 open,T01,T01,ok,T01,ok,T01,ok,T01,ok
+11,T00 archived / T01 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+12,T00 open / T02 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+13,T00 open / T02 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+14,T00 archived / T02 open,T02,T02,ok,T02,ok,T02,ok,T02,ok
+15,T00 archived / T02 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+16,T01 open / T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+17,T01 open / T00 archived,T01,T01,ok,T01,ok,T01,ok,T01,ok
+18,T01 archived / T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+19,T01 archived / T00 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+20,T01 open / T02 open,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+21,T01 open / T02 archived,T01,T01,ok,T01,ok,T01,ok,T01,ok
+22,T01 archived / T02 open,T02,T02,ok,T02,ok,T02,ok,T02,ok
+23,T01 archived / T02 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+24,T02 open / T00 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+25,T02 open / T00 archived,T02,T02,ok,T02,ok,T02,ok,T02,ok
+26,T02 archived / T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+27,T02 archived / T00 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+28,T02 open / T01 open,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+29,T02 open / T01 archived,T02,T02,ok,T02,ok,T02,ok,T02,ok
+30,T02 archived / T01 open,T01,T01,ok,T01,ok,T01,ok,T01,ok
+31,T02 archived / T01 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+32,T00 open / T01 open / T02 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+33,T00 open / T01 open / T02 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+34,T00 open / T01 archived / T02 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+35,T00 open / T01 archived / T02 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+36,T00 archived / T01 open / T02 open,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+37,T00 archived / T01 open / T02 archived,T01,T01,ok,T01,ok,T01,ok,T01,ok
+38,T00 archived / T01 archived / T02 open,T02,T02,ok,T02,ok,T02,ok,T02,ok
+39,T00 archived / T01 archived / T02 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+40,T00 open / T02 open / T01 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+41,T00 open / T02 open / T01 archived,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+42,T00 open / T02 archived / T01 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+43,T00 open / T02 archived / T01 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+44,T00 archived / T02 open / T01 open,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+45,T00 archived / T02 open / T01 archived,T02,T02,ok,T02,ok,T02,ok,T02,ok
+46,T00 archived / T02 archived / T01 open,T01,T01,ok,T01,ok,T01,ok,T01,ok
+47,T00 archived / T02 archived / T01 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+48,T01 open / T00 open / T02 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+49,T01 open / T00 open / T02 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+50,T01 open / T00 archived / T02 open,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+51,T01 open / T00 archived / T02 archived,T01,T01,ok,T01,ok,T01,ok,T01,ok
+52,T01 archived / T00 open / T02 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+53,T01 archived / T00 open / T02 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+54,T01 archived / T00 archived / T02 open,T02,T02,ok,T02,ok,T02,ok,T02,ok
+55,T01 archived / T00 archived / T02 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+56,T01 open / T02 open / T00 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+57,T01 open / T02 open / T00 archived,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+58,T01 open / T02 archived / T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+59,T01 open / T02 archived / T00 archived,T01,T01,ok,T01,ok,T01,ok,T01,ok
+60,T01 archived / T02 open / T00 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+61,T01 archived / T02 open / T00 archived,T02,T02,ok,T02,ok,T02,ok,T02,ok
+62,T01 archived / T02 archived / T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+63,T01 archived / T02 archived / T00 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+64,T02 open / T00 open / T01 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+65,T02 open / T00 open / T01 archived,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+66,T02 open / T00 archived / T01 open,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+67,T02 open / T00 archived / T01 archived,T02,T02,ok,T02,ok,T02,ok,T02,ok
+68,T02 archived / T00 open / T01 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+69,T02 archived / T00 open / T01 archived,T00,T00,ok,T00,ok,T00,ok,T00,ok
+70,T02 archived / T00 archived / T01 open,T01,T01,ok,T01,ok,T01,ok,T01,ok
+71,T02 archived / T00 archived / T01 archived,None,ValueError,error,ValueError,error,None,ok,None,ok
+72,T02 open / T01 open / T00 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+73,T02 open / T01 open / T00 archived,T01,T01,ok,T01,ok,T02,wrong,T01,ok
+74,T02 open / T01 archived / T00 open,T00,T00,ok,T00,ok,T02,wrong,T00,ok
+75,T02 open / T01 archived / T00 archived,T02,T02,ok,T02,ok,T02,ok,T02,ok
+76,T02 archived / T01 open / T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+77,T02 archived / T01 open / T00 archived,T01,T01,ok,T01,ok,T01,ok,T01,ok
+78,T02 archived / T01 archived / T00 open,T00,T00,ok,T00,ok,T00,ok,T00,ok
+79,T02 archived / T01 archived / T00 archived,None,ValueError,error,ValueError,error,None,ok,None,ok

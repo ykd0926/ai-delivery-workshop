@@ -1,0 +1,22 @@
+{
+  "expected": "b496b8d8a731293ebfe8449c09ac0e98872491fa",
+  "actual": "b496b8d8a731293ebfe8449c09ac0e98872491fa",
+  "checks": 5,
+  "status": "FAIL",
+  "exit": 1,
+  "when": "2026-12-25T06:24:54.047396+00:00",
+  "python": "3.11.9",
+  "system": "Windows",
+  "stages": [
+    {
+      "name": "rules",
+      "command": "python -m unittest discover -s tests -v -p test_contract.py",
+      "checks": 5,
+      "exit": 1,
+      "log": "rules.log"
+    }
+  ],
+  "scope": "local teaching snapshot",
+  "git": "git version 2.53.0.windows.1",
+  "reason": "rules 未通过，详见 rules.log"
+}
