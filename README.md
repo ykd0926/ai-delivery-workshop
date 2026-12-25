@@ -18,7 +18,7 @@
 
 ## 先把成品跑起来
 
-解压到可写目录，在包含 `server.py` 的文件夹打开终端。示范环境用 Python 3.11 和 Git 2.32 以上版本。Python 只用标准库，浏览器使用现代版本。若本机命令叫 `py -3.11` 或 `python3`，请相应替换下文的 `python`。
+解压到可写目录，在包含 `server.py` 的文件夹打开终端。示范环境用 Python 3.11 和 Git 2.32 以上版本。八章基础练习只用 Python 标准库，配合现代浏览器即可。若本机命令叫 `py -3.11` 或 `python3`，请相应替换下文的 `python`。
 
 ```sh
 python --version
@@ -53,6 +53,16 @@ python verify.py
 
 看到 `WORKSHOP OK` 表示 18 项检查、分支合并、边界回放、79 组对照和独立交接都符合教学预期。第二阶段的异常和错版受阻都要真的发生，演练才算成功。脚本不会检查你的 `work/` 或实际点击页面。只装了 Python 时，可以先做第 01、02、04、05、06 章。
 
+## 第 06 章选做 · 18 项检查全过，按钮真能派单吗？
+
+```sh
+python browser_lab.py
+```
+
+Playwright 会在两个版本中分别点击「派出下一单」，再让旧标签页尝试派单。打开本次输出的 `report.html`，对照截图、请求和归档表，看看 T01 什么时候消失、T02 为什么还在。
+
+首次运行可能联网下载 Chromium 和项目专用的 Playwright。已备好环境时可加 `--offline`。八章教程和 `python verify.py` 均无需这些依赖。[看实验步骤、验收标准和回执](docs/browser-lab.md)
+
 ## 遇到异常时先排除这三件事
 
 | 现象 | 先做什么 |
@@ -61,7 +71,7 @@ python verify.py
 | 改了代码却看不到变化 | 核对用的是 `python work/server.py` 还是 `python server.py`。停止旧进程，重新启动并打开新地址 |
 | 交接时显示受阻 | 先比完整提交号，再核对 Git 是否安装、bundle 路径有无空格、引号是否成对。保留原回执，确认后另跑一轮 |
 
-GitHub Actions 使用 Python 3.11，在 Windows、macOS 和 Linux 上分别执行同一条 `python verify.py` 命令。每个平台都要完成五个阶段，具体结果可在[运行记录](https://github.com/ykd0926/ai-delivery-workshop/actions/workflows/verify.yml)查看。浏览器交互另按第 06 章检查。
+GitHub Actions 使用 Python 3.11，在 Windows、macOS 和 Linux 上分别执行同一条 `python verify.py` 命令。每个平台都要完成五个阶段，具体结果可在[运行记录](https://github.com/ykd0926/ai-delivery-workshop/actions/workflows/verify.yml)查看。浏览器交互既可按第 06 章手动检查，也可用独立的 [Chromium 工作流](.github/workflows/browser.yml)验收。
 
 [本地实测记录](evidence/README.md) · [可复制的交接卡](examples/receipt.md) · [来源与许可说明](docs/credits.md)
 
