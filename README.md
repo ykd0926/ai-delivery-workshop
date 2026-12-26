@@ -63,6 +63,8 @@ Playwright 会在两个版本中分别点击「派出下一单」，再让旧标
 
 首次运行可能联网下载 Chromium 和项目专用的 Playwright。已备好环境时可加 `--offline`。八章教程和 `python verify.py` 均无需这些依赖。[看实验步骤、验收标准和回执](docs/browser-lab.md)
 
+**配套技术文章** · [AI 编程实战：18 项测试全部通过，为什么软件还是不能用？](https://www.cnblogs.com/team-agent/p/24083160)
+
 ## 遇到异常时先排除这三件事
 
 | 现象 | 先做什么 |
